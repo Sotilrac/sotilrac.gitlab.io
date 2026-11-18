@@ -93,6 +93,8 @@ $$P_{loss} = (V_{in} - V_{out}) \times I_{load}$$
 
 The bigger the gap between the panic above and the calm below, and the more people you are serving, the more heat you dissipate, until the part goes into thermal shutdown. This lines up with Friedman's claim that stress comes from your position in the system (the gap you are bridging) more than from the amount of work. A buck converter does the same job differently: it switches, stores energy in its inductor and capacitor, and passes it on transformed, at a fraction of the loss.
 
+{% fig "/img/blog/the-buck-stops-here/buck-converter.svg", "A buck converter: the switch chops the input, the diode keeps current flowing while it's open, and the inductor and capacitor smooth it into a steady, lower output." %}
+
 <!-- prettier-ignore -->
 {% versus "Linear regulator", "Buck converter", "Stepping 12 V down to 3.3 V at 1 A. The buck figures assume a typical 90% efficient part." %}
 Efficiency | 27% | 90%

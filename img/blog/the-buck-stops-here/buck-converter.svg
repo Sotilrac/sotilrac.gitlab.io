@@ -1,0 +1,62 @@
+<!-- Buck converter schematic: switch, freewheeling diode, LC output filter, load. -->
+<svg width="620" height="220" viewBox="0 0 620 220" preserveAspectRatio="xMidYMid meet"
+    xmlns="http://www.w3.org/2000/svg" version="1.1">
+
+    <rect width="620" height="220" fill="white"/>
+
+    <style type="text/css">
+        <![CDATA[
+            .wire { fill: none; stroke: black; stroke-width: 2; }
+            text { font-family: Verdana; font-size: 18px; fill: black; }
+            .small { font-size: 14px; }
+        ]]>
+    </style>
+
+    <!-- Input source -->
+    <polyline points="70,108 70,50 120,50" class="wire"/>
+    <circle cx="70" cy="130" r="22" class="wire"/>
+    <text x="63" y="124" class="small">+</text>
+    <text x="65" y="148" class="small">−</text>
+    <polyline points="70,152 70,200" class="wire"/>
+    <text x="10" y="136">V<tspan class="small" dy="4">in</tspan></text>
+
+    <!-- Switch -->
+    <circle cx="124" cy="50" r="4" class="wire" fill="black"/>
+    <line x1="124" y1="50" x2="166" y2="28" class="wire"/>
+    <circle cx="170" cy="50" r="4" class="wire" fill="white"/>
+    <polyline points="174,50 250,50" class="wire"/>
+    <text x="140" y="22">S</text>
+
+    <!-- Diode, cathode up -->
+    <polyline points="250,50 250,110" class="wire"/>
+    <polygon points="232,145 268,145 250,110" class="wire"/>
+    <line x1="232" y1="110" x2="268" y2="110" class="wire"/>
+    <polyline points="250,145 250,200" class="wire"/>
+    <text x="276" y="135">D</text>
+
+    <!-- Inductor -->
+    <polyline points="250,50 290,50" class="wire"/>
+    <path d="M290,50 a10,10 0 0 1 20,0 a10,10 0 0 1 20,0 a10,10 0 0 1 20,0 a10,10 0 0 1 20,0" class="wire"/>
+    <polyline points="370,50 530,50" class="wire"/>
+    <text x="323" y="28">L</text>
+
+    <!-- Capacitor -->
+    <polyline points="420,50 420,118" class="wire"/>
+    <line x1="398" y1="118" x2="442" y2="118" class="wire"/>
+    <line x1="398" y1="130" x2="442" y2="130" class="wire"/>
+    <polyline points="420,130 420,200" class="wire"/>
+    <text x="452" y="131">C</text>
+
+    <!-- Load -->
+    <polyline points="530,50 530,95" class="wire"/>
+    <rect x="510" y="95" width="40" height="70" class="wire"/>
+    <polyline points="530,165 530,200" class="wire"/>
+    <text x="560" y="136">V<tspan class="small" dy="4">out</tspan></text>
+
+    <!-- Ground rail -->
+    <polyline points="70,200 530,200" class="wire"/>
+    <circle cx="250" cy="200" r="3" fill="black"/>
+    <circle cx="420" cy="200" r="3" fill="black"/>
+    <circle cx="250" cy="50" r="3" fill="black"/>
+    <circle cx="420" cy="50" r="3" fill="black"/>
+</svg>
