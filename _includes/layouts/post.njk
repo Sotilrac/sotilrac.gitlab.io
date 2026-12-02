@@ -44,7 +44,7 @@ layout: layouts/base.njk
             {% if updated %}<span class="post-updated">updated <time datetime="{{ updated | dateFormat('iso') }}" itemprop="dateModified">{{ updated | dateFormat('isodate') }}</time></span>{% endif %}
             <span class="post-meta-actions">
                 {% for tag in tags %}{% if tag != "posts" and tag != "drafts" %}<a class="post-tag" href="/tags/?tag={{ tag }}">{{ tag }}</a>{% endif %}{% endfor %}
-                <a class="post-sponsor" href="https://github.com/sponsors/Sotilrac" target="_blank" rel="noopener noreferrer" title="Sponsor on GitHub"><span class="icon">{{ icon("fa-heart") }}</span> Sponsor</a>
+                <a class="post-sponsor" href="https://buymeacoffee.com/sotilrac" target="_blank" rel="noopener noreferrer" title="Buy me a coffee"><span class="icon">{{ icon("fa-heart") }}</span> Sponsor</a>
             </span>
         </p>
     </header>
